@@ -1,12 +1,12 @@
 {
   "name": "ember-backend",
   "version": "1.0.0",
-  "description": "Ember Restaurant Platform – NestJS API",
+  "description": "Ember Restaurant Platform \u2013 NestJS API",
   "scripts": {
-    "build": "nest build",
-    "start": "nest start",
-    "start:dev": "nest start --watch",
-    "start:prod": "node dist/main"
+    "build": "node init && nest build",
+    "start": "node init && nest start",
+    "start:dev": "node init && nest start --watch",
+    "start:prod": "node init && node dist/main"
   },
   "dependencies": {
     "@nestjs/common": "^10.3.0",
