@@ -1,0 +1,444 @@
+/* ─────────────────────────────────────────────
+   EMBER ADMIN — Dashboard page styles
+   ───────────────────────────────────────────── */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Page header ──────────────────────────── */
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.pageTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: var(--text-primary);
+}
+
+.pageSubtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* ── Stat cards ───────────────────────────── */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.statCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.statCard:hover {
+  border-color: var(--ember-orange);
+  transform: translateY(-2px);
+}
+
+.statTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.statIcon {
+  color: var(--ember-orange);
+  opacity: 0.85;
+}
+
+.statValue {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+  font-family: 'Syne', sans-serif;
+}
+
+.statBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statSub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.deltaPos {
+  font-size: 11px;
+  font-weight: 600;
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.12);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.deltaNeg {
+  font-size: 11px;
+  font-weight: 600;
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+/* ── Shared card shell ────────────────────── */
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Main row: orders + activity ──────────── */
+
+.mainRow {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 16px;
+}
+
+/* ── Pills ────────────────────────────────── */
+
+.pills {
+  display: flex;
+  gap: 6px;
+}
+
+.pillWarn {
+  font-size: 11px;
+  font-weight: 600;
+  color: #f59e0b;
+  background: rgba(245, 158, 11, 0.12);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.pillDanger {
+  font-size: 11px;
+  font-weight: 600;
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.12);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+/* ── Orders table ─────────────────────────── */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.table td {
+  padding: 11px 0;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.orderId {
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  padding-right: 12px;
+}
+
+.orderItems {
+  color: var(--text-secondary);
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 12px;
+}
+
+/* Status badges */
+
+.statusBadge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.sPreparing { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+.sKitchen   { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+.sDelayed   { background: rgba(239, 68, 68, 0.15);  color: #ef4444; }
+.sReady     { background: rgba(34, 197, 94, 0.15);  color: #22c55e; }
+
+/* Time cells */
+
+.timeNormal {
+  font-family: monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.timeDelay {
+  font-family: monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ef4444;
+}
+
+.timeReady {
+  font-family: monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #22c55e;
+  letter-spacing: 0.04em;
+}
+
+.viewBtn {
+  font-size: 12px;
+  color: var(--ember-orange);
+  border: 1px solid rgba(var(--ember-orange-rgb, 228, 93, 32), 0.35);
+  border-radius: var(--radius-sm, 6px);
+  background: transparent;
+  padding: 4px 12px;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.viewBtn:hover {
+  background: var(--ember-orange);
+  color: #fff;
+  border-color: var(--ember-orange);
+}
+
+.tableFooter {
+  margin-top: 14px;
+  text-align: center;
+}
+
+/* ── Shared link ──────────────────────────── */
+
+.viewAllLink {
+  font-size: 12px;
+  color: var(--ember-orange);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.viewAllLink:hover {
+  text-decoration: underline;
+}
+
+/* ── Activity panel ───────────────────────── */
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.activityItem {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.activityIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.activityText {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.activityTime {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.sparklineWrap {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+}
+
+.sparklineLabel {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+/* ── Bottom row: inventory + goals ───────── */
+
+.bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Inventory */
+
+.invList {
+  display: flex;
+  flex-direction: column;
+}
+
+.invItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.invItem:last-child {
+  border-bottom: none;
+}
+
+.invName {
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.invBadge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.ibOut { background: rgba(239, 68, 68, 0.15);  color: #ef4444; }
+.ibLow { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+.ibIn  { background: rgba(34, 197, 94, 0.15);  color: #22c55e; }
+
+/* Goals */
+
+.goalList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.goalItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.goalMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.goalName {
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.goalPct {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ember-orange);
+}
+
+.progressBar {
+  height: 6px;
+  background: var(--bg-hover);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--ember-orange);
+  border-radius: 999px;
+  transition: width 0.8s ease;
+}
+
+/* ── Responsive ───────────────────────────── */
+
+@media (max-width: 1200px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .mainRow { grid-template-columns: 1fr; }
+  .bottomRow { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .pageHeader { flex-direction: column; gap: 12px; }
+}
+
+@media (max-width: 400px) {
+  .statsGrid { grid-template-columns: 1fr; }
+}
